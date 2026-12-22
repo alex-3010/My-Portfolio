@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex | Portfolio </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"/>
+ </head>
+<body>
+  <div class="shell">
+    <!-- Mobile Top Bar -->
+    <header class="mobile-header">
+      <a href="#home" class="wordmark" data-route="home" style="font-size: 1.3rem;">Alex <span>//</span></a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Fixed Left Sidebar Command Console -->
+    <aside class="sidebar" id="sidebar" aria-label="Command Console Sidebar">
+      <div class="sidebar-top">
+        <div class="identity">
+          <div class="emblem-wrap">
+            <!-- Minimal Geometric Sharingan-Inspired SVG Emblem -->
+            <svg class="emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="29" stroke="#222633" stroke-width="2" />
+              <circle cx="32" cy="32" r="19" stroke="#e11d48" stroke-width="1.75" />
+              <circle cx="32" cy="32" r="6" fill="#e11d48" />
+              <circle cx="32" cy="13" r="3.4" fill="#f3f4f6" />
+              <circle cx="48.5" cy="41.5" r="3.4" fill="#f3f4f6" />
+              <circle cx="15.5" cy="41.5" r="3.4" fill="#f3f4f6" />
+            </svg>
+            <div>
+              <a href="#home" class="wordmark" data-route="home">Alex <span>//</span></a>
+              <p class="subtitle">FULL STACK DEVELOPER</p>
+            </div>
+          </div>
+
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+          </div>
+        </div>
+
+        <nav class="side-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active" data-route="home">
+            <span>Home</span>
+            <span class="nav-index">01</span>
+          </a>
+          <a href="#about" class="nav-link" data-route="about">
+            <span>About</span>
+            <span class="nav-index">02</span>
+          </a>
+          <a href="#skills" class="nav-link" data-route="skills">
+            <span>Skills</span>
+            <span class="nav-index">03</span>
+          </a>
+          <a href="#projects" class="nav-link" data-route="projects">
+            <span>Projects</span>
+            <span class="nav-index">04</span>
+          </a>
+          <a href="#contact" class="nav-link" data-route="contact">
+            <span>Contact</span>
+            <span class="nav-index">05</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <a href="https://github.com/alex-3010" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="
+https://www.linkedin.com/in/mahaalexander93" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://mail.google.com/mail/u/0/#inbox">Email</a>
+        </div>
+        <p class="copyright">© 2026 Alex // Shinobi Command Center</p>
+      </div>
+    </aside>
+
+    <!-- Right Scrollable Content Stage -->
+    <main class="stage">
+      <div class="stage-inner">
+        <!-- 01. HOME / INTERFACE VIEW -->
+        <section id="view-home" class="page-view is-active">
+          <p class="section-tag">01 // Interface</p>
+          <h1 class="hero-title">Hi, I'm <span class="accent">Alex</span></h1>
+          <p class="lead">
+            Full Stack Developer crafting fast, resilient web applications from the Shinobi Command Center. Clean architecture, disciplined execution, zero unnecessary bloat.
+          </p>
+
+          <div class="metrics-row">
+            <div class="metric">
+              <div class="metric-value">Fresher</div>
+              <div class="metric-label">Quick Problem Solving Skill</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">3</div>
+              <div class="metric-label">Missions Shipped</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">Full Stack</div>
+              <div class="metric-label">Core Focus</div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a href="#projects" class="btn" data-route="projects">Explore Missions</a>
+            <a href="#contact" class="btn btn-secondary" data-route="contact">Open Comms</a>
+          </div>
+        </section>
+
+        <!-- 02. ABOUT VIEW -->
+        <section id="view-about" class="page-view">
+          <p class="section-tag">02 // Origin Story</p>
+          <h2 class="page-title">About <span class="accent">Me</span></h2>
+          <p class="lead">
+           I build clean, responsive interfaces and I'm growing into backend development with Python and SQL.
+          </p>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Origin Story</h3>
+              <p>
+                My path started with curiosity for how the web works under the hood—moving from semantic HTML and CSS layouts into full-stack JavaScript systems, APIs, and relational databases.
+              </p>
+            </article>
+            <article class="card">
+              <h3>My Mission</h3>
+              <p>
+                To build dependable, accessible web products that respect users' time, with clean and maintainable code.
+              </p>
+            </article>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-date">2026-PRESENT</span>
+              <h3>Full Stack Developer</h3>
+              <p>Besant Technologies, Anna Nagar, Chennai. Learning Python, SQL, and full-stack web development through hands-on projects.</p>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2022 — 2025</span>
+              <h3>Bachelor of Computer Applications &amp;  (BCA) </h3>
+              <p>Completed my BCA degree and built my foundation in programming and computer science.</p>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">Certification</span>
+              <h3>Front-End Certificate</h3>
+              <p>Covers responsive layouts and interactive web interfaces.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- 03. SKILLS VIEW -->
+        <section id="view-skills" class="page-view">
+          <p class="section-tag">03 // Jutsu &amp; Arsenal</p>
+          <h2 class="page-title">Technical <span class="accent">Skills</span></h2>
+          <p class="lead">
+            Core technologies and workflows used to take products from concept to production.
+          </p>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Frontend</h3>
+              <p>Accessible markup, sharp editorial layouts, and smooth client-side interactivity.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Backend &amp; Data</h3>
+              <p>Structured APIs, authentication flows, and reliable data modeling.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>REST APIs</li>
+                <li>MySQL</li>
+              </ul>
+            </article>
+             <article class="card">
+              <h3>Frame Work</h3>
+              <p>learning to build reusable, component-based interfaces</p>
+              <ul class="tags">
+                <li>React.js</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Tools &amp; Workflow</h3>
+              <p>Clean version control, fast debugging, and repeatable deployments.</p>
+              <ul class="tags">
+                <li>Git &amp; GitHub</li>
+                <li>VS Code</li>
+                <li>CI/CD</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- 04. PROJECTS VIEW -->
+        <section id="view-projects" class="page-view">
+          <p class="section-tag">04 // Completed Missions</p>
+          <h2 class="page-title">Selected <span class="accent">Projects</span></h2>
+
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="database">DataBase</button>
+            <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+
+          <div class="grid-2">
+            <article class="card project-card" data-category="database">
+                <div class="project-meta">
+                    <span>MISSION 01</span>
+                    <span>DATABASE</spann>
+                </div>
+                <h3>Hospital Data Management System</h3>
+                <p>MySQL database for patients, doctors, and appointments. Normalized to 3NF with referential integrity, CRUD, and JOIN queries.</p>
+                <ul class="tages">
+                    <li>MySQL</li>
+                </ul>
+            </article>
+            <article class="card project-card" data-category="frontend">
+              <div class="project-meta">
+                <span>MISSION 02</span>
+                <span>FRONTEND</span>
+              </div>
+              <h3>Shinobi Portfolio</h3>
+              <p>Split-screen editorial command center built with zero frameworks and crisp responsive CSS.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JS</li>
+              </ul>
+            </article>
+
+            <article class="card project-card" data-category="fullstack">
+              <div class="project-meta">
+                <span>MISSION 03</span>
+                <span>FULL STACK</span>
+              </div>
+              <h3>Skill track</h3>
+              <p>Developed SkillTrack, an Employee Skill Matrix Management System using HTML, CSS, JavaScript, Python, and MySQL.</p>
+               <ul class="tags">
+                <li>SQL</li>
+                <li>Python</li>
+                <li>html</li>
+                <li>Css</li>
+                <li>JavaScript</li>
+
+              </ul>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 05. CONTACT VIEW -->
+        <section id="view-contact" class="page-view">
+          <p class="section-tag">05 // Open Comms</p>
+          <h2 class="page-title">Contact <span class="accent">Me</span></h2>
+          <p class="lead">
+            Available for freelance projects, collaborations, and full-time engineering roles.
+          </p>
+
+          <div class="card form-card">
+            <form id="contact-form">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Brief me on your project or role..." required></textarea>
+              </label>
+              <div>
+                <button type="submit" class="btn">Send Dispatch</button>
+              </div>
+              <p id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    const sidebar = document.getElementById("sidebar");
+    const backdrop = document.getElementById("backdrop");
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.querySelectorAll(".nav-link[data-route]");
+    const routeTriggers = document.querySelectorAll("[data-route]");
+    const pageViews = document.querySelectorAll(".page-view");
+
+    function closeMobileMenu() {
+      sidebar.classList.remove("is-open");
+      backdrop.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function openMobileMenu() {
+      sidebar.classList.add("is-open");
+      backdrop.classList.add("is-open");
+      menuToggle.setAttribute("aria-expanded", "true");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      if (sidebar.classList.contains("is-open")) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+    });
+
+    backdrop.addEventListener("click", closeMobileMenu);
+
+    function navigateTo(route) {
+      const target = document.getElementById(`view-${route}`);
+      if (!target) return;
+
+      pageViews.forEach((view) => {
+        view.classList.toggle("is-active", view === target);
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.dataset.route === route);
+      });
+
+      closeMobileMenu();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    routeTriggers.forEach((el) => {
+      el.addEventListener("click", (event) => {
+        event.preventDefault();
+        navigateTo(el.dataset.route);
+      });
+    });
+
+    // Project Filters
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const category = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
+        projectCards.forEach((card) => {
+          const matches = category === "all" || card.dataset.category === category;
+          card.classList.toggle("is-hidden", !matches);
+        });
+      });
+    });
+
+    // Contact Form Submission Feedback
+    const contactForm = document.getElementById("contact-form");
+    const statusEl = document.getElementById("form-status");
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(contactForm);
+      const name = String(data.get("name") || "Shinobi").trim();
+      statusEl.textContent = `> Dispatch received from ${name}. I will respond shortly.`;
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
